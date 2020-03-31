@@ -1,6 +1,6 @@
 Here's a list with all the foods added by Bounty of the Land and their values:
 
-* [CROP] - [HUNGER] - [SATURATION]
+* [ITEM] - [HUNGER] - [SATURATION]
 
 * **Corn** - 1 ♥ - 0.6
 * **Yam** - 2 ♥ - 1.2
