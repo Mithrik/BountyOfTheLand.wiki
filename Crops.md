@@ -36,3 +36,5 @@ Wild crops are a set of plants generated in the overworld that when broken produ
 * **Perennial Rye:** Wild rye. Found in all Taigas, snowy, not snowy, and Mega Taigas.
 * **Einkorn:** Wild wheat. Found in Plains.
 * **Bitter Yam:** Wild yam. Found in the Jungles and Swamps.
+
+_Side-note: Wild crops have a small (and for grains, VERY small) chance of dropping a single item of whatever their crop yields._
